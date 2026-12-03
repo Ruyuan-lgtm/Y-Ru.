@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/style-clone/style-profile-master.schema.json",
+  "$comment": "Schema version 1.1 adds governed extensions and optional reference provenance fields. See docs/FIELD_DICTIONARY.md and docs/STYLE_LIBRARY_GUIDE.md.",
+  "title": "Style Clone Bilingual Master Profile",
+  "description": "Bilingual source-of-truth profile. Export localized JSON from this master without changing rule IDs or structure.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "profile_id",
+    "profile_version",
+    "status",
+    "references",
+    "evidence_notes",
+    "style_identity",
+    "controls",
+    "consistency_anchors",
+    "open_questions",
+    "extensions"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.1"},
+    "profile_id": {"type": "string", "minLength": 1},
+    "profile_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "status": {"enum": ["draft", "reviewed", "validated", "deprecated"]},
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "role", "source", "scope"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "role": {"enum": ["style_reference", "content_reference", "layout_reference", "system_reference", "current_output", "task_brief"]},
+          "source": {"type": "string", "minLength": 1},
+          "scope": {"$ref": "#/$defs/i18nText"},
+          "creator": {"type": "string"},
+          "rights_status": {"enum": ["user_owned", "licensed", "public_domain", "link_only", "unknown", "not_applicable"]},
+          "archive_policy": {"enum": ["store_copy", "store_thumbnail", "link_only", "do_not_store", "unknown", "not_applicable"]}
+        }
+      }
+    },
+    "evidence_notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "kind", "control", "statement", "evidence", "confidence"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["observation", "inference", "user_requirement", "design_choice"]},
+          "control": {"$ref": "#/$defs/controlName"},
+          "statement": {"$ref": "#/$defs/i18nText"},
+          "evidence": {"type": "string"},
+          "confidence": {"enum": ["high", "medium", "low", "unknown"]}
+        }
+      }
+    },
+    "style_identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "identity_statement", "narrative_stance", "scope", "core_gene"],
+      "properties": {
+        "name": {"$ref": "#/$defs/i18nText"},
+        "identity_statement": {"$ref": "#/$defs/i18nText"},
+        "narrative_stance": {"$ref": "#/$defs/i18nText"},
+        "scope": {"enum": ["image_only", "reference_set", "artist_or_movement_claim"]},
+        "core_gene": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "feature", "relationship", "function", "condition", "allowed_change", "evidence_ids"],
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "feature": {"$ref": "#/$defs/i18nText"},
+              "relationship": {"$ref": "#/$defs/i18nText"},
+              "function": {"$ref": "#/$defs/i18nText"},
+              "condition": {"$ref": "#/$defs/i18nText"},
+              "allowed_change": {"$ref": "#/$defs/i18nText"},
+              "evidence_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+            }
+          }
+        }
+      }
+    },
+    "controls": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "style_identity", "color_system", "lighting_system", "composition_system", "scale_system",
+        "painting_language", "edge_hierarchy", "finish_control", "information_density", "material_texture",
+        "subject_design", "visual_anchor", "visual_tension"
+      ],
+      "properties": {
+        "style_identity": {"$ref": "#/$defs/control"},
+        "color_system": {"$ref": "#/$defs/control"},
+        "lighting_system": {"$ref": "#/$defs/control"},
+        "composition_system": {"$ref": "#/$defs/control"},
+        "scale_system": {"$ref": "#/$defs/control"},
+        "painting_language": {"$ref": "#/$defs/control"},
+        "edge_hierarchy": {"$ref": "#/$defs/control"},
+        "finish_control": {"$ref": "#/$defs/control"},
+        "information_density": {"$ref": "#/$defs/control"},
+        "material_texture": {"$ref": "#/$defs/control"},
+        "subject_design": {"$ref": "#/$defs/control"},
+        "visual_anchor": {"$ref": "#/$defs/control"},
+        "visual_tension": {"$ref": "#/$defs/control"}
+      }
+    },
+    "consistency_anchors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "description", "rule_ids", "verification"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "description": {"$ref": "#/$defs/i18nText"},
+          "rule_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "verification": {"$ref": "#/$defs/i18nText"}
+        }
+      }
+    },
+    "open_questions": {"type": "array", "items": {"$ref": "#/$defs/i18nText"}},
+    "extensions": {
+      "description": "Governed fields outside the stable 13-control baseline. Extensions must not silently redefine baseline controls.",
+      "type": "array",
+      "items": {"$ref": "#/$defs/extension"}
+    }
+  },
+  "$defs": {
+    "i18nText": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["zh", "en"],
+      "properties": {
+        "zh": {"type": "string"},
+        "en": {"type": "string"}
+      }
+    },
+    "controlName": {
+      "enum": [
+        "style_identity", "color_system", "lighting_system", "composition_system", "scale_system",
+        "painting_language", "edge_hierarchy", "finish_control", "information_density", "material_texture",
+        "subject_design", "visual_anchor", "visual_tension"
+      ]
+    },
+    "control": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "rules"],
+      "properties": {
+        "status": {"enum": ["active", "inactive", "not_applicable", "pending"]},
+        "rules": {"type": "array", "items": {"$ref": "#/$defs/rule"}}
+      }
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "category", "scope", "priority", "instruction", "condition", "reason", "depends_on", "excludes", "evidence_ids", "verification"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "category": {"enum": ["style", "content", "presentation"]},
+        "scope": {"enum": ["core", "project_locked", "conditional", "free"]},
+        "priority": {"enum": ["must", "should", "may"]},
+        "instruction": {"$ref": "#/$defs/i18nText"},
+        "condition": {"$ref": "#/$defs/i18nText"},
+        "reason": {"$ref": "#/$defs/i18nText"},
+        "depends_on": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "excludes": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "verification": {"$ref": "#/$defs/i18nText"}
+      }
+    },
+    "extension": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "status", "applies_when", "evidence_ids", "verification", "rules"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^EXT-[A-Z0-9_-]+$"},
+        "name": {"$ref": "#/$defs/i18nText"},
+        "status": {"enum": ["candidate", "active", "deprecated"]},
+        "applies_when": {"$ref": "#/$defs/i18nText"},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "verification": {"$ref": "#/$defs/i18nText"},
+        "rules": {"type": "array", "items": {"$ref": "#/$defs/rule"}}
+      }
+    }
+  }
+}

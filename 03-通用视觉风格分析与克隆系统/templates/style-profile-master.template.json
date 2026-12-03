@@ -1,0 +1,65 @@
+{
+  "$schema": "../schemas/style-profile-master.schema.json",
+  "schema_version": "1.1",
+  "profile_id": "STYLE-ID",
+  "profile_version": "0.1.0",
+  "status": "draft",
+  "references": [
+    {
+      "id": "REF-01",
+      "role": "style_reference",
+      "source": "填写实际文件名/链接/附件标识",
+      "scope": {"zh": "说明这份参考能支持哪些判断", "en": "Describe the scope of claims supported by this reference."},
+      "creator": "unknown",
+      "rights_status": "unknown",
+      "archive_policy": "link_only"
+    }
+  ],
+  "evidence_notes": [
+    {
+      "id": "OBS-01",
+      "kind": "observation",
+      "control": "color_system",
+      "statement": {"zh": "填写直接可见的色彩事实", "en": "Describe a directly visible color fact."},
+      "evidence": "填写位置/区域/样本编号",
+      "confidence": "high"
+    }
+  ],
+  "style_identity": {
+    "name": {"zh": "填写风格档案名", "en": "Name this style profile."},
+    "identity_statement": {"zh": "简述风格身份与边界", "en": "Summarize the style identity and boundaries."},
+    "narrative_stance": {"zh": "填写分析者的解释，并保持其为解释", "en": "State an interpretation and keep it labeled as an interpretation."},
+    "scope": "reference_set",
+    "core_gene": [
+      {
+        "id": "GENE-01",
+        "feature": {"zh": "可识别特征是什么", "en": "What is the identifiable feature?"},
+        "relationship": {"zh": "该特征与其它元素如何组织", "en": "How is it organized with other elements?"},
+        "function": {"zh": "它完成什么视觉/叙事作用", "en": "What visual or narrative function does it serve?"},
+        "condition": {"zh": "什么条件下需保持", "en": "Under which conditions must it remain?"},
+        "allowed_change": {"zh": "哪些部分允许变化", "en": "Which parts may change?"},
+        "evidence_ids": ["OBS-01"]
+      }
+    ]
+  },
+  "controls": {
+    "style_identity": {"status": "active", "rules": []},
+    "color_system": {"status": "active", "rules": []},
+    "lighting_system": {"status": "pending", "rules": []},
+    "composition_system": {"status": "active", "rules": []},
+    "scale_system": {"status": "pending", "rules": []},
+    "painting_language": {"status": "active", "rules": []},
+    "edge_hierarchy": {"status": "pending", "rules": []},
+    "finish_control": {"status": "pending", "rules": []},
+    "information_density": {"status": "active", "rules": []},
+    "material_texture": {"status": "pending", "rules": []},
+    "subject_design": {"status": "active", "rules": []},
+    "visual_anchor": {"status": "active", "rules": []},
+    "visual_tension": {"status": "pending", "rules": []}
+  },
+  "consistency_anchors": [],
+  "open_questions": [
+    {"zh": "列出当前仍需更多参考或用户决定的问题", "en": "List questions that need more references or user decisions."}
+  ],
+  "extensions": []
+}
