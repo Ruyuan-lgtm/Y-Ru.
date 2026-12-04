@@ -6,9 +6,9 @@
 
 统一入口和可复制命令见 [`START_HERE.md`](./START_HERE.md)。它负责路由到网页上传、仓库阅读或模型记忆；完整规则仍以 `SYSTEM.md` / `PORTABLE_SYSTEM.md` 为准。
 
-### 网页端上传
+### 网页端/桌面端上传
 
-上传 `PORTABLE_SYSTEM.md` 和参考图/任务材料，然后发送。启动指令和附件边界的完整说明见 [`START_HERE.md`](./START_HERE.md)：
+ChatGPT 网页端和桌面版采用相同流程：上传 `PORTABLE_SYSTEM.md` 和参考图/任务材料，然后发送。启动指令和附件边界的完整说明见 [`START_HERE.md`](./START_HERE.md)：
 
 ```text
 启动风格分析和克隆系统。
