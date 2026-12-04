@@ -1,0 +1,53 @@
+{
+  "task_id": "TASK-ID",
+  "mode": "adapt",
+  "profile_id": "STYLE-ID",
+  "profile_version": "0.1.0",
+  "lock_mode": "balanced",
+  "theme": {
+    "purpose": "填写用途",
+    "audience": "填写受众",
+    "subject": "填写主体身份/数量/形态",
+    "action_or_state": "填写动作或状态",
+    "environment": "填写场景、时间和空间",
+    "subject_environment_relation": "填写主题关系和预期视觉实现",
+    "narrative_intent": "填写希望传达什么",
+    "mood": {
+      "primary": "填写主情绪及视觉承载者",
+      "secondary": "填写可选次情绪及视觉承载者"
+    },
+    "exact_text": [],
+    "must_keep": [],
+    "may_change": [],
+    "must_not": []
+  },
+  "render": {
+    "aspect_ratio": "unknown",
+    "composition_notes": "",
+    "quantity": 1,
+    "format": "unknown",
+    "delivery_notes": ""
+  },
+  "backend": {
+    "name": "unknown",
+    "version": "unknown",
+    "input_mode": "unknown",
+    "tested_capabilities": []
+  },
+  "adaptation_checks": {
+    "palette_mapping": "pending",
+    "medium_translation": "pending",
+    "composition_density_reflow": "pending",
+    "focus_finish_transfer": "pending",
+    "conflicts": []
+  },
+  "requested_outputs": [
+    "style_profile_zh.json",
+    "style_profile_en.json",
+    "simple_prompt_zh",
+    "natural_language_prompt_1_full",
+    "natural_language_prompt_2_standard",
+    "natural_language_prompt_3_concise",
+    "natural_language_prompt_4_theme_transfer"
+  ]
+}
