@@ -1,0 +1,29 @@
+{
+  "id": "CASE-0002",
+  "title": "美国不同年龄组的日均休闲与运动时间",
+  "primary_logic": "编目",
+  "forms": [
+    "单一图表型",
+    "比较型"
+  ],
+  "methods": [],
+  "status": "草案",
+  "source_url": "https://www.bls.gov/opub/ted/2025/time-spent-in-leisure-and-sports-in-2024.htm",
+  "accessed": "2026-12-18",
+  "archive": "仅外链",
+  "open_issues": [
+    "尚未进行独立人工复核及读者测试"
+  ],
+  "datasets": [
+    {
+      "file": "hours.csv",
+      "level": "转录",
+      "grain": "分组维度 × 人群，单位为小时/日",
+      "key": [
+        "dimension",
+        "group"
+      ],
+      "source": "BLS 图表的 Chart Data 选项卡，按表中顺序转录有数值的行"
+    }
+  ]
+}

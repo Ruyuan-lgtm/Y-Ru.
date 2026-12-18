@@ -3,9 +3,11 @@
 - 档案状态：`draft`
 - 迁移成熟度：`untested`
 - 当前版本：`0.1.0`
-- 主档案：[`profile.json`](profile.json)
-- 来源说明：[`source-notes.md`](source-notes.md)
-- 修订记录：[`CHANGELOG.md`](CHANGELOG.md)
+- 主档案：`profile.json`
+- 来源说明：`source-notes.md`
+- 修订记录：`CHANGELOG.md`
+
+建档后将以上文件名改为指向实际文件的相对链接。
 
 ## 使用范围
 

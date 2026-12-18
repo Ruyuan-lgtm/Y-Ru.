@@ -1,0 +1,12 @@
+dimension,group,hours_per_day
+total,all,5.07
+sex,men,5.48
+sex,women,4.67
+age,15-19,5.36
+age,20-24,4.67
+age,25-34,4.26
+age,35-44,3.80
+age,45-54,4.32
+age,55-64,5.34
+age,65-74,6.52
+age,75+,7.56

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="790"
+  viewBox="0 0 960 790" role="img" aria-labelledby="title desc">
+  <title id="title">日均休闲与运动时间，年龄组间最多相差 3.76 小时</title>
+  <desc id="desc">2024 年美国各年龄组的日均小时数。15–19：5.36，20–24：4.67，25–34：4.26，35–44：3.80，45–54：4.32，55–64：5.34，65–74：6.52，75 岁及以上：7.56。</desc>
+  <rect width="960" height="790" fill="#f9f8f3"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#152f3b">
+    <path d="M48 45h35" stroke="#b94927" stroke-width="6"/>
+    <text x="96" y="51" font-size="18" font-weight="bold">美国时间利用调查　/　2024</text>
+    <text x="48" y="112" font-size="36" font-weight="bold">日均休闲与运动时间，年龄组间最多相差 3.76 小时</text>
+    <text x="48" y="156" font-size="21">各年龄组在同一年的均值，不能据此推断个人随年龄增长的变化。</text>
+    <text x="48" y="218" font-size="18">年龄（岁）</text>
+    <text x="912" y="218" font-size="18" text-anchor="end">小时 / 日</text>
+    <path d="M192 234V659" stroke="#7d9299"/>
+    <text x="192" y="218" font-size="18" text-anchor="middle">0</text>
+    <path d="M348 234V659" stroke="#d0d9da"/>
+    <text x="348" y="218" font-size="18" text-anchor="middle">2</text>
+    <path d="M504 234V659" stroke="#d0d9da"/>
+    <text x="504" y="218" font-size="18" text-anchor="middle">4</text>
+    <path d="M660 234V659" stroke="#d0d9da"/>
+    <text x="660" y="218" font-size="18" text-anchor="middle">6</text>
+    <path d="M816 234V659" stroke="#d0d9da"/>
+    <text x="816" y="218" font-size="18" text-anchor="middle">8</text>
+    <g transform="translate(0 256)" font-size="20">
+      <text x="48" y="7">15–19</text>
+      <rect x="192" y="-13" width="418.08" height="26" fill="#246977"/>
+      <rect x="616.08" y="-13" width="58" height="26" fill="#f9f8f3"/>
+      <text x="622.08" y="7" fill="#246977" font-weight="bold">5.36</text>
+    </g>
+    <g transform="translate(0 310)" font-size="20">
+      <text x="48" y="7">20–24</text>
+      <rect x="192" y="-13" width="364.26" height="26" fill="#246977"/>
+      <rect x="562.26" y="-13" width="58" height="26" fill="#f9f8f3"/>
+      <text x="568.26" y="7" fill="#246977" font-weight="bold">4.67</text>
+    </g>
+    <g transform="translate(0 364)" font-size="20">
+      <text x="48" y="7">25–34</text>
+      <rect x="192" y="-13" width="332.28" height="26" fill="#246977"/>
+      <rect x="530.28" y="-13" width="58" height="26" fill="#f9f8f3"/>
+      <text x="536.28" y="7" fill="#246977" font-weight="bold">4.26</text>
+    </g>
+    <g transform="translate(0 418)" font-size="20">
+      <text x="48" y="7">35–44</text>
+      <rect x="192" y="-13" width="296.40" height="26" fill="#ae421f"/>
+      <rect x="494.40" y="-13" width="108" height="26" fill="#f9f8f3"/>
+      <text x="500.40" y="7" fill="#ae421f" font-weight="bold">3.80 最少</text>
+    </g>
+    <g transform="translate(0 472)" font-size="20">
+      <text x="48" y="7">45–54</text>
+      <rect x="192" y="-13" width="336.96" height="26" fill="#246977"/>
+      <rect x="534.96" y="-13" width="58" height="26" fill="#f9f8f3"/>
+      <text x="540.96" y="7" fill="#246977" font-weight="bold">4.32</text>
+    </g>
+    <g transform="translate(0 526)" font-size="20">
+      <text x="48" y="7">55–64</text>
+      <rect x="192" y="-13" width="416.52" height="26" fill="#246977"/>
+      <rect x="614.52" y="-13" width="58" height="26" fill="#f9f8f3"/>
+      <text x="620.52" y="7" fill="#246977" font-weight="bold">5.34</text>
+    </g>
+    <g transform="translate(0 580)" font-size="20">
+      <text x="48" y="7">65–74</text>
+      <rect x="192" y="-13" width="508.56" height="26" fill="#246977"/>
+      <rect x="706.56" y="-13" width="58" height="26" fill="#f9f8f3"/>
+      <text x="712.56" y="7" fill="#246977" font-weight="bold">6.52</text>
+    </g>
+    <g transform="translate(0 634)" font-size="20">
+      <text x="48" y="7">75 岁及以上</text>
+      <rect x="192" y="-13" width="589.68" height="26" fill="#ae421f"/>
+      <rect x="787.68" y="-13" width="108" height="26" fill="#f9f8f3"/>
+      <text x="793.68" y="7" fill="#ae421f" font-weight="bold">7.56 最多</text>
+    </g>
+    <path d="M48 690H912" stroke="#bdcbce"/>
+    <g font-size="17" fill="#405c65">
+      <text x="48" y="728">来源　美国劳工统计局（BLS），The Economics Daily，2025 年 9 月 15 日</text>
+      <text x="48" y="758">口径　仅取年龄组，按原表两位小数计算差值。数字使用十进制小时。</text>
+    </g>
+  </g>
+</svg>

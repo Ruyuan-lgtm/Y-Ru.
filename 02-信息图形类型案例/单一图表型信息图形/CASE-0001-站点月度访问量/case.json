@@ -1,0 +1,38 @@
+{
+  "id": "CASE-0001",
+  "title": "三个站点的月度访问变化",
+  "primary_logic": "编年",
+  "forms": [
+    "单一图表型",
+    "比较型"
+  ],
+  "methods": [],
+  "status": "草案",
+  "source_url": "https://www.w3.org/WAI/tutorials/images/examples/long-description/",
+  "accessed": "2026-12-18",
+  "archive": "仅外链",
+  "open_issues": [
+    "站点 3 的季度值与月值之和相差 9 千，汇总口径待核验"
+  ],
+  "datasets": [
+    {
+      "file": "visitors.csv",
+      "level": "转录",
+      "grain": "站点 × 报告期，单位为千",
+      "key": [
+        "site",
+        "period"
+      ],
+      "source": "W3C 长描述 Values 表，含原表季度值"
+    },
+    {
+      "file": "totals.csv",
+      "level": "派生",
+      "grain": "每个站点一行，单位为千",
+      "key": [
+        "site"
+      ],
+      "source": "visitors.csv，单月之和及其与原表季度值之差"
+    }
+  ]
+}

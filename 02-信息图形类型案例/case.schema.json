@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "信息图案例登记",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "primary_logic",
+    "forms",
+    "methods",
+    "status",
+    "source_url",
+    "accessed",
+    "archive",
+    "open_issues",
+    "datasets"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^CASE-[0-9]{4,}$"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "primary_logic": {
+      "enum": [
+        "编年",
+        "层级",
+        "编目",
+        "字母表",
+        "地理"
+      ]
+    },
+    "forms": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "混合型",
+          "文字列表型",
+          "时间轴型",
+          "操作示意型",
+          "流程图型",
+          "比较型",
+          "地图型",
+          "摄影图解型",
+          "层级图型",
+          "单一图表型",
+          "文字可视化型",
+          "剖解型",
+          "视觉简历型",
+          "手绘型",
+          "时间分类矩阵型",
+          "三维型",
+          "词云型"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "methods": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "status": {
+      "enum": [
+        "草案",
+        "已复核",
+        "已验证"
+      ]
+    },
+    "source_url": {
+      "type": "string",
+      "pattern": "^https?://[^/\\s]+",
+      "format": "uri"
+    },
+    "accessed": {
+      "type": "string",
+      "format": "date"
+    },
+    "archive": {
+      "enum": [
+        "仅外链",
+        "授权副本",
+        "公共领域",
+        "用户提供且可归档"
+      ]
+    },
+    "open_issues": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reviewer",
+        "date",
+        "evidence"
+      ],
+      "properties": {
+        "reviewer": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "evidence": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      }
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "file",
+          "level",
+          "grain",
+          "key",
+          "source"
+        ],
+        "properties": {
+          "file": {
+            "type": "string",
+            "pattern": "^[^/\\\\]+\\.csv$"
+          },
+          "level": {
+            "enum": [
+              "原始",
+              "转录",
+              "派生",
+              "视觉"
+            ]
+          },
+          "grain": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "key": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "source": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "已复核",
+              "已验证"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "review"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "已验证"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "open_issues": {
+            "maxItems": 0
+          }
+        }
+      }
+    }
+  ]
+}
