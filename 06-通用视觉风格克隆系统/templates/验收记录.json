@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.0",
+  "review_id": null,
+  "task": {
+    "id": null,
+    "version": null
+  },
+  "artifact": null,
+  "checks": [
+    {
+      "dimension": "style",
+      "requirement_id": null,
+      "required": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "dimension": "content",
+      "requirement_id": null,
+      "required": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "dimension": "locks",
+      "requirement_id": null,
+      "required": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "dimension": "text_layout",
+      "requirement_id": null,
+      "required": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "dimension": "technical",
+      "requirement_id": null,
+      "required": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "dimension": "series",
+      "requirement_id": null,
+      "required": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    }
+  ],
+  "target_improvement": null,
+  "protected_changes": null,
+  "overall": "unknown",
+  "reviewed_at": null
+}

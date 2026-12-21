@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.0",
+  "profile_id": null,
+  "version": null,
+  "parent_profile": null,
+  "status": "初提未测",
+  "references": [],
+  "reference_content": [],
+  "scope": {
+    "applicable": [],
+    "excluded": []
+  },
+  "modules": [
+    {
+      "id": "01",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "02",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "03",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "04",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "05",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "06",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "07",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "08",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "09",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "10",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "11",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "12",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    },
+    {
+      "id": "13",
+      "status": "pending",
+      "reason": null,
+      "rule_ids": []
+    }
+  ],
+  "rules": [],
+  "measurements": [],
+  "validation_records": []
+}
