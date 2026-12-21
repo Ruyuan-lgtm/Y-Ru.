@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "3.0",
   "task_id": null,
   "version": null,
   "mode": null,
@@ -16,7 +16,8 @@
     "environment": null,
     "narrative": null,
     "mood": null,
-    "technical": null
+    "technical": null,
+    "subject": null
   },
   "inapplicable_reasons": {},
   "protected_rule_ids": [],
@@ -30,5 +31,12 @@
     "submitted_text": null
   },
   "outputs": [],
-  "artifact_status": "not_generated"
+  "artifact_status": "not_generated",
+  "slots": [],
+  "prompt_versions": {
+    "zh_json": null,
+    "en_json": null,
+    "zh_simple": null,
+    "zh_natural": null
+  }
 }

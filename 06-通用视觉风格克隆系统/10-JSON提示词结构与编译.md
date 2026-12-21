@@ -1,73 +1,64 @@
 # JSON 提示词结构与编译
 
-完整空白文件见[生成提示词.json](./templates/生成提示词.json)。它组织一次生成意图，来源与验收依据保留在[三记录](./06-记录契约与字段迁移.md)中。模板采用稳定英文键名，中文稿和英文稿只翻译描述值。这里给出格式约定，不宣称任何平台原生解析这些字段。
+方法版本 3.0。完整模板见[中文 JSON](./templates/生成提示词.json)和[英文 JSON](./templates/英文生成提示词.json)。字段描述与翻译规则共用[四版本输出契约](./11-四版本输出契约.md)。模板中的 null 表示待填写，不代表已分析完成。
 
-## 顶层字段
+## 顶层结构
 
-| 键 | 类型 | 填写内容 |
-|---|---|---|
-| metadata | object | 方法、档案、任务版本，模式与语言 |
-| style | object | 十三项在本次画面中的表达，引用 rule_ids |
-| character | object 或 null | 有人物时填写身份与状态，无人物时说明不适用 |
-| environment | object | 场景、时间、氛围、纵深和主体空间关系 |
-| narrative | object | 受众、意图、关系、张力、路径、落点及序列作用 |
-| mood | object 或 null | 有依据的主次感受和复杂性，无关时注明原因 |
-| technical | object | 画幅、尺寸、景别、格式、数量、原文与负向限制 |
-| adaptation | object | 本次配色、材料、疏密及焦点的迁移决定 |
-| constraints | object | 保护规则、实际要求及不适用字段 |
-
-六个表达对象 style、character、environment、narrative、mood、technical 保留插画课程的分工，metadata、adaptation、constraints 提供本次来源、迁移和约束上下文。不能按顶层键数量判断观察维度覆盖率。
-
-## style 与十三项对应
-
-| 仓库字段 | JSON 路径 |
+| 键 | 用途 |
 |---|---|
-| 01 风格本体 | medium、narrative_stance，参考名称另记 artist_reference / movement |
-| 02 色彩 | color_palette |
-| 03 光线 | light_logic |
-| 04 构图 | composition |
-| 05 尺度 | scale_relationships |
-| 06 造型线质 | form_language、line_quality |
-| 07 边缘 | edge_control |
-| 08 完成度 | finish_distribution |
-| 09 材质肌理 | material_texture |
-| 10 主体场景规则 | subject_environment_rules |
-| 11 密度 | detail_density |
-| 12 视觉锚点 | visual_anchor_rules |
-| 13 张力 | visual_tension_rules |
-| 14 / 15 扩展 | extensions.typography / symbol_geometry |
-| 16 负向限制 | technical.negative_constraints |
+| metadata | 方法、档案、任务版本，语言、母版或任务稿类型及输入状态 |
+| style | 本次具体视觉表达、核心规则、条件规则和可变范围 |
+| subject | 通用主体类型、身份、数量、状态、必要特征和关系 |
+| character | 有人物时的专有形态与身份描述，无人物可为 null |
+| environment | 场景、时间、氛围、纵深及主体关系 |
+| narrative | 意图、受众、关系、张力、路径、落点与序列职责 |
+| mood | 有证据的主次感受与复杂性，非必需时说明不适用 |
+| technical | 画幅、尺寸、景别、格式、数量、准确文案与限制 |
+| adaptation | 色彩、材料、疏密及焦点适配结果 |
+| constraints | 必须要求、保护项、不适用字段及已知未知项 |
+| slots | 通用母版中的可变内容及任务稿的绑定结果 |
 
-表中未带顶层的路径均位于 style 下。style 中保存关系，本次谁承担关系写到 character、environment、narrative。规则 ID 将两者连起来，相同要求保留一个权威表述。
+## 十三项映射
 
-## 人物、情绪与序列对象
+| 编号 | style 内路径 |
+|---|---|
+| 01 | medium、narrative_stance，来源另记 artist_reference / movement |
+| 02 | color_palette |
+| 03 | light_logic |
+| 04 | composition |
+| 05 | scale_relationships |
+| 06 | form_language、line_quality |
+| 07 | edge_control |
+| 08 | finish_distribution |
+| 09 | material_texture |
+| 10 | subject_environment_rules |
+| 11 | detail_density |
+| 12 | visual_anchor_rules |
+| 13 | visual_tension_rules |
 
-character 启用后可填写 identity、face、posture、expression、gaze、costume、distinctive_feature。身份结构和辨识标记与当前姿态、视线分开。产品等其他主体在任务 requirements 和 environment.relation_to_subject 中描述，必要时按主体类型增设对象并注明契约版本。
+14、15 分别位于 extensions.typography、extensions.symbol_geometry。16 进入 technical.negative_constraints。颜色中的 dominant、secondary、accent 分别写取值及角色，distribution 写区域关系。数字取值附单位与测量依据，未知用定性描述或 null。
 
-mood 启用后可填写 primary、secondary、complexity，分别说明感受及其可见承载者。没有次情绪依据时可留 null 并写原因，不硬造复合情绪。
+style.invariants 每项含 rule_id、statement、acceptance、source_ids。conditional_rules 每项含 condition、rule_ids。allowed_variations 每项含 target、range、reason。rule_ids 引用风格档案，不重复生成冲突的规则定义。
 
-narrative.sequence 启用后记录 frame_id、position、function、relation_to_previous、shared_rule_ids。单图保持 null。首帧说明起始作用，后续帧核对关系是否在画面中可读。
+character 启用后填写 identity、face、posture、expression、gaze、costume、distinctive_feature，和 subject 的同名语义保持一致。mood 启用后填写 primary、secondary、complexity，说明可见承载者，无依据的项可为 null。
 
-constraints.requirements 的每项含 id、statement、priority、source、acceptance。technical.exact_text 保存要求逐字出现的原文，翻译其他描述时原文按任务要求保留。negative_constraints 逐项说明禁止对象和范围。
+narrative.sequence 用于多帧，填写 frame_id、position、function、relation_to_previous、shared_rule_ids。单图为 null，首帧说明起始功能。constraints.requirements 每项含 id、statement、priority、source、acceptance。inapplicable_fields 每项含 path、reason，known_unknowns 每项含 path、impact、blocking、resolution_needed。
 
-## 三版本编译
+## 从母版到任务
 
-1. 先填写并校验中文稿。用 null 标未知，空数组标尚未填报或没有条目，原因写入 inapplicable_fields 或任务记录。
-2. 生成英文稿，language 改为 en。键、ID、数字、规则引用、准确文案和否定作用域保持一致，描述值翻译。
-3. 生成中文自然语言稿，依次组织意图、核心规则、本次主体与环境、路径张力、迁移决定、规格和必要限制。不能遗漏保护项。
-4. 对照三稿的相同规则 ID，检查数值与单位、主客体、画幅、文字、数量、关系和否定范围。有差异时回到同一任务源修改并重新编译。
-5. 按实际工具能力提交 JSON 文本或自然语言文本。只保存确实提交的版本，工具返回结果与原始档案分别归档。
+1. 保存风格核心、条件与边界，给可变内容建立 slots。
+2. 收到主题后核对必需条件，填写 subject、环境与规格，再完成四项适配。
+3. 按 slots.target_path 填入真实值并检查类型和约束。必填缺失不能记 ready。
+4. 核对核心、内容与规格的兼容性。存在冲突时保留 draft，记录影响及待决定项。
+5. 从同一稿编译英文 JSON、中文简易稿与中文完整自然语言稿，核对四版一致。
+6. 生成前确认工具接受哪些文本或参数，记录实际提交版本。只有实际产物通过相应检查后才写验收通过。
 
-字段详略便于整理重点，但不能赋予可量化的模型权重。重复提示词无法保证画法稳定。支持参数须查实际入口并通过任务结果复核，不默认使用某个参考权重。
+slots 的 name、target_path、type、required、constraints、value、status 及可选 reason 按[输出契约](./11-四版本输出契约.md)填写。母版只表示复用准备，尚需每次主题绑定和适配。
 
-## 三层校验
+## 格式、语义与执行检查
 
-格式层检查双引号、逗号、括号、数据类型与转义换行。JSON 内不写注释、尾逗号或未加引号的中文占位符。
+JSON 使用双引号、合法类型和转义换行，不放注释、尾逗号或未加引号的占位说明。格式通过后核对字段与真实任务，重点检查原文、主体、关系、比例口径、负向范围及规则引用。
 
-语义层检查实际任务是否完整，人物身份与状态是否混合，原图题材是否误锁，核心与项目要求是否冲突，数字是否有口径，各个 ID 是否能找到依据。null 不等于不适用，关键未知需要显式处理。
+英文翻译维持相同字段结构和保护值，翻译描述值。简易稿可压缩说明，但必须覆盖所有核心和必须要求。自然语言稿不得暗中添加构图或内容。每版独立可用，不用“同上”省略关键条件。
 
-执行层检查工具接受哪些输入、参考用途是否正确、转换后有无漏项，并验证实际产物。语法正确、语义清楚和结果通过分别记录。
-
-## 更新与复用
-
-更换主题重新填写 adaptation 及本次内容，核对核心条件是否仍适用。修改核心产生派生档案。局部修订记录父任务、目标和保护范围。三版本全部更新后仍需验收新产物，不能沿用旧产物的通过状态。
+不同工具对结构化文本的处理需要实测，字段长度不代表模型权重。输出格式正确不保证风格保持，仍需参考与产物并排审查。

@@ -1,0 +1,26 @@
+{
+  "schema_version": "3.0",
+  "method_source": null,
+  "profile": {
+    "id": null,
+    "version": null,
+    "location": null,
+    "core_rules": []
+  },
+  "references": [],
+  "task": {
+    "id": null,
+    "version": null,
+    "location": null
+  },
+  "bound_slots": [],
+  "baseline": null,
+  "output_locations": {
+    "zh_json": null,
+    "en_json": null,
+    "zh_simple": null,
+    "zh_natural": null
+  },
+  "open_items": [],
+  "next_step": null
+}

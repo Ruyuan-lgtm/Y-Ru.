@@ -1,11 +1,13 @@
 {
   "metadata": {
-    "schema_version": "2.0",
+    "schema_version": "3.0",
     "profile_id": null,
     "profile_version": null,
     "task_id": null,
     "mode": null,
-    "language": "zh-CN"
+    "language": "zh-CN",
+    "prompt_kind": "reusable_master",
+    "artifact_status": "draft"
   },
   "style": {
     "rule_ids": [],
@@ -47,7 +49,10 @@
     "extensions": {
       "typography": null,
       "symbol_geometry": null
-    }
+    },
+    "invariants": [],
+    "conditional_rules": [],
+    "allowed_variations": []
   },
   "character": null,
   "environment": {
@@ -87,6 +92,16 @@
   "constraints": {
     "protected_rule_ids": [],
     "requirements": [],
-    "inapplicable_fields": []
-  }
+    "inapplicable_fields": [],
+    "known_unknowns": []
+  },
+  "subject": {
+    "type": null,
+    "identity": null,
+    "count": null,
+    "state_action": null,
+    "required_features": [],
+    "relationships": []
+  },
+  "slots": []
 }

@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "schema_version": "3.0",
+    "profile_id": null,
+    "profile_version": null,
+    "task_id": null,
+    "mode": null,
+    "language": "en",
+    "prompt_kind": "reusable_master",
+    "artifact_status": "draft"
+  },
+  "style": {
+    "rule_ids": [],
+    "narrative_stance": null,
+    "medium": null,
+    "artist_reference": null,
+    "movement": null,
+    "color_palette": {
+      "dominant": null,
+      "secondary": null,
+      "accent": null,
+      "distribution": null,
+      "highlight_shadow_relation": null
+    },
+    "light_logic": {
+      "direction": null,
+      "quality": null,
+      "contrast": null,
+      "function": null
+    },
+    "composition": {
+      "hierarchy": null,
+      "depth": null,
+      "negative_space": null
+    },
+    "scale_relationships": null,
+    "form_language": null,
+    "line_quality": null,
+    "edge_control": null,
+    "finish_distribution": null,
+    "material_texture": {
+      "image_medium": null,
+      "object_surface_treatment": null
+    },
+    "subject_environment_rules": null,
+    "detail_density": null,
+    "visual_anchor_rules": null,
+    "visual_tension_rules": null,
+    "extensions": {
+      "typography": null,
+      "symbol_geometry": null
+    },
+    "invariants": [],
+    "conditional_rules": [],
+    "allowed_variations": []
+  },
+  "character": null,
+  "environment": {
+    "setting": null,
+    "time": null,
+    "atmosphere": null,
+    "depth_structure": null,
+    "relation_to_subject": null
+  },
+  "narrative": {
+    "intent": null,
+    "audience": null,
+    "character_scene_relation": null,
+    "tension_elements": null,
+    "visual_path": null,
+    "anchor_point": null,
+    "lingering_question": null,
+    "sequence": null
+  },
+  "mood": null,
+  "technical": {
+    "aspect_ratio": null,
+    "width_px": null,
+    "height_px": null,
+    "shot_type": null,
+    "output_format": null,
+    "count": null,
+    "exact_text": [],
+    "negative_constraints": []
+  },
+  "adaptation": {
+    "color": null,
+    "material": null,
+    "layout_density": null,
+    "focus": null
+  },
+  "constraints": {
+    "protected_rule_ids": [],
+    "requirements": [],
+    "inapplicable_fields": [],
+    "known_unknowns": []
+  },
+  "subject": {
+    "type": null,
+    "identity": null,
+    "count": null,
+    "state_action": null,
+    "required_features": [],
+    "relationships": []
+  },
+  "slots": []
+}
