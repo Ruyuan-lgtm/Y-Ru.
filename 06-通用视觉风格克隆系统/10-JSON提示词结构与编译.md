@@ -1,6 +1,6 @@
 # JSON 提示词结构与编译
 
-方法版本 3.0。完整模板见[中文 JSON](./templates/生成提示词.json)和[英文 JSON](./templates/英文生成提示词.json)。字段描述与翻译规则共用[四版本输出契约](./11-四版本输出契约.md)。模板中的 null 表示待填写，不代表已分析完成。
+方法版本 3.1。完整模板见[中文 JSON](./templates/生成提示词.json)和[英文 JSON](./templates/英文生成提示词.json)。字段描述与翻译规则共用[四版本输出契约](./11-四版本输出契约.md)。模板中的 null 表示待填写，不代表已分析完成。
 
 ## 顶层结构
 
@@ -62,3 +62,10 @@ JSON 使用双引号、合法类型和转义换行，不放注释、尾逗号或
 英文翻译维持相同字段结构和保护值，翻译描述值。简易稿可压缩说明，但必须覆盖所有核心和必须要求。自然语言稿不得暗中添加构图或内容。每版独立可用，不用“同上”省略关键条件。
 
 不同工具对结构化文本的处理需要实测，字段长度不代表模型权重。输出格式正确不保证风格保持，仍需参考与产物并排审查。
+
+
+## 3.1 关系字段
+
+新增 style.identity_definition、cultural_source、regional_controls，补充 light_logic.atmosphere、environment_reflection 及 composition.subject_placement、spatial_relationships。subject 增加 material、color。narrative 增加 attention_hierarchy、tension_relations。constraints.module_coverage 连接十三项、规则与输出路径。所有字段的条目结构、适用范围和旧稿迁移见[VSCF 融合规范](./13-VSCF融合与视觉关系控制.md)。
+
+VSCF 的 format 对应 technical，style_identity 对应风格定义与来源，painting_language 拆入画法、线质、边缘和完成度，material_system 拆分绘制媒介与主体材质。subject_system 对应 subject 及人物专项，anchor_system 对应注意力层级，tension_system 对应张力关系，negative_prompt 按实际任务映射 technical.negative_constraints。未提供的细节保持未知，不通过字段改名声称已完整分析。

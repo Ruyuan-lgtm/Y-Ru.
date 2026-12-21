@@ -1,5 +1,5 @@
 {
-  "schema_version": "3.0",
+  "schema_version": "3.1",
   "profile_id": null,
   "version": null,
   "parent_profile": null,
@@ -15,82 +15,110 @@
       "id": "01",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "02",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "03",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "04",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "05",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "06",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "07",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "08",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "09",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "10",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "11",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "12",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     },
     {
       "id": "13",
       "status": "pending",
       "reason": null,
-      "rule_ids": []
+      "rule_ids": [],
+      "observations": [],
+      "uncertainties": []
     }
   ],
   "rules": [],
   "measurements": [],
-  "validation_records": []
+  "validation_records": [],
+  "identity_definition": null,
+  "regional_controls": []
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "3.0",
+  "schema_version": "3.1",
   "review_id": null,
   "task": {
     "id": null,
@@ -59,5 +59,137 @@
   "target_improvement": null,
   "protected_changes": null,
   "overall": "unknown",
-  "reviewed_at": null
+  "reviewed_at": null,
+  "module_checks": [
+    {
+      "module_id": "01",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "02",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "03",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "04",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "05",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "06",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "07",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "08",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "09",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "10",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "11",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "12",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "module_id": "13",
+      "rule_id": null,
+      "artifact_region": null,
+      "expected": null,
+      "observed": null,
+      "status": "unknown",
+      "evidence": [],
+      "reason": null
+    }
+  ]
 }

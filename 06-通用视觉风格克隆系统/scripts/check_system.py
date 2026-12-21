@@ -36,4 +36,7 @@ def check():
     assert '{{slot_name}}' in doc
     print('PASS: standalone parity, JSON syntax, bilingual template parity, 13 modules, links and four-output entrances.')
     print('Scope: document and blank-template checks only. No image fidelity or live memory test performed.')
-if __name__ == '__main__': check()
+if __name__ == '__main__':
+    check()
+    from check_vscf import check as check_vscf
+    check_vscf()

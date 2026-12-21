@@ -1,0 +1,122 @@
+{
+  "version": "3.1",
+  "source": "VSCF",
+  "mapping": [
+    {
+      "vscf_id": "01",
+      "repository_id": "01",
+      "name": "风格本体",
+      "prompt_paths": [
+        "/style/identity_definition",
+        "/style/medium",
+        "/style/narrative_stance"
+      ]
+    },
+    {
+      "vscf_id": "02",
+      "repository_id": "02",
+      "name": "色彩",
+      "prompt_paths": [
+        "/style/color_palette"
+      ]
+    },
+    {
+      "vscf_id": "03",
+      "repository_id": "03",
+      "name": "光线",
+      "prompt_paths": [
+        "/style/light_logic"
+      ]
+    },
+    {
+      "vscf_id": "04",
+      "repository_id": "04",
+      "name": "构图",
+      "prompt_paths": [
+        "/style/composition",
+        "/narrative/visual_path"
+      ]
+    },
+    {
+      "vscf_id": "05",
+      "repository_id": "05",
+      "name": "尺度",
+      "prompt_paths": [
+        "/style/scale_relationships"
+      ]
+    },
+    {
+      "vscf_id": "06",
+      "repository_id": "06",
+      "name": "绘画语言",
+      "prompt_paths": [
+        "/style/form_language",
+        "/style/line_quality"
+      ]
+    },
+    {
+      "vscf_id": "07",
+      "repository_id": "07",
+      "name": "边缘",
+      "prompt_paths": [
+        "/style/edge_control",
+        "/style/regional_controls"
+      ]
+    },
+    {
+      "vscf_id": "08",
+      "repository_id": "08",
+      "name": "完成度",
+      "prompt_paths": [
+        "/style/finish_distribution",
+        "/style/regional_controls"
+      ]
+    },
+    {
+      "vscf_id": "09",
+      "repository_id": "11",
+      "name": "信息密度",
+      "prompt_paths": [
+        "/style/detail_density",
+        "/style/regional_controls"
+      ]
+    },
+    {
+      "vscf_id": "10",
+      "repository_id": "09",
+      "name": "材质纹理",
+      "prompt_paths": [
+        "/style/material_texture",
+        "/subject/material"
+      ]
+    },
+    {
+      "vscf_id": "11",
+      "repository_id": "10",
+      "name": "主体设计",
+      "prompt_paths": [
+        "/style/subject_environment_rules",
+        "/subject",
+        "/character"
+      ]
+    },
+    {
+      "vscf_id": "12",
+      "repository_id": "12",
+      "name": "视觉锚点",
+      "prompt_paths": [
+        "/style/visual_anchor_rules",
+        "/narrative/attention_hierarchy"
+      ]
+    },
+    {
+      "vscf_id": "13",
+      "repository_id": "13",
+      "name": "张力",
+      "prompt_paths": [
+        "/style/visual_tension_rules",
+        "/narrative/tension_relations"
+      ]
+    }
+  ]
+}

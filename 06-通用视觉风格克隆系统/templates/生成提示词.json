@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "schema_version": "3.0",
+    "schema_version": "3.1",
     "profile_id": null,
     "profile_version": null,
     "task_id": null,
@@ -26,12 +26,16 @@
       "direction": null,
       "quality": null,
       "contrast": null,
-      "function": null
+      "function": null,
+      "atmosphere": null,
+      "environment_reflection": null
     },
     "composition": {
       "hierarchy": null,
       "depth": null,
-      "negative_space": null
+      "negative_space": null,
+      "subject_placement": null,
+      "spatial_relationships": null
     },
     "scale_relationships": null,
     "form_language": null,
@@ -52,7 +56,14 @@
     },
     "invariants": [],
     "conditional_rules": [],
-    "allowed_variations": []
+    "allowed_variations": [],
+    "identity_definition": null,
+    "cultural_source": {
+      "description": null,
+      "source_ids": [],
+      "status": "unknown"
+    },
+    "regional_controls": []
   },
   "character": null,
   "environment": {
@@ -70,7 +81,9 @@
     "visual_path": null,
     "anchor_point": null,
     "lingering_question": null,
-    "sequence": null
+    "sequence": null,
+    "attention_hierarchy": [],
+    "tension_relations": []
   },
   "mood": null,
   "technical": {
@@ -93,7 +106,138 @@
     "protected_rule_ids": [],
     "requirements": [],
     "inapplicable_fields": [],
-    "known_unknowns": []
+    "known_unknowns": [],
+    "module_coverage": [
+      {
+        "module_id": "01",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/identity_definition",
+          "/style/medium",
+          "/style/narrative_stance"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "02",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/color_palette"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "03",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/light_logic"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "04",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/composition",
+          "/narrative/visual_path"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "05",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/scale_relationships"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "06",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/form_language",
+          "/style/line_quality"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "07",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/edge_control",
+          "/style/regional_controls"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "08",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/finish_distribution",
+          "/style/regional_controls"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "09",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/material_texture",
+          "/subject/material"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "10",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/subject_environment_rules",
+          "/subject",
+          "/character"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "11",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/detail_density",
+          "/style/regional_controls"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "12",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/visual_anchor_rules",
+          "/narrative/attention_hierarchy"
+        ],
+        "reason": null
+      },
+      {
+        "module_id": "13",
+        "status": "pending",
+        "rule_ids": [],
+        "prompt_paths": [
+          "/style/visual_tension_rules",
+          "/narrative/tension_relations"
+        ],
+        "reason": null
+      }
+    ]
   },
   "subject": {
     "type": null,
@@ -101,7 +245,9 @@
     "count": null,
     "state_action": null,
     "required_features": [],
-    "relationships": []
+    "relationships": [],
+    "material": null,
+    "color": null
   },
   "slots": []
 }
