@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="190" viewBox="0 0 180 190" role="img" aria-labelledby="title desc">
+  <title id="title">酒曲图符</title><desc id="desc">用简化方块表示酒曲，作为加曲环节的投入物。</desc>
+  <style>.line{fill:none;stroke:#1F2827;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.fill{fill:#FAF9F4;stroke:#1F2827;stroke-width:4}.text{font:600 24px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#1F2827;text-anchor:middle}</style>
+  <rect width="180" height="190" rx="8" fill="#FAF9F4"/>
+  <path class="fill" d="M38 68L105 44L145 62L78 88Z"/><path class="fill" d="M38 68V120L78 142V88Z"/><path class="fill" d="M78 88L145 62V116L78 142Z"/>
+  <path class="line" d="M95 102l5-2M118 91l5-2M104 120l5-2"/>
+  <text class="text" x="90" y="174">酒曲</text>
+</svg>
