@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1700" viewBox="0 0 1000 1700"><rect width="1000" height="1700" fill="white"/>
+<text x="35" y="62" font-family="Microsoft YaHei,sans-serif" font-size="36" fill="#222222">① 一粒高粱如何变成白酒？</text>
+<text x="36" y="103" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#222222">原酒去贮存，酒醅入循环。</text>
+<text x="36" y="131" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">传统浓香型固态酿造案例 · 灰度结构前检 · 不是最终画风</text>
+<text x="36" y="168" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">高粱是故事入口，案例实际采用多粮；环形不代表时间或比例。</text>
+<text x="340" y="222" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#222222">② 沿箭头看去向与回返</text>
+<g id="edge-E01"><polyline points="180,285 230,310" fill="none" stroke="#555555" stroke-width="2"/><polygon points="230,310 220.0009312717024,309.86352814656226 223.89138128027125,302.08262812942456" fill="#555555"/></g>
+<g id="edge-E02"><polyline points="380,310 480,330" fill="none" stroke="#555555" stroke-width="2"/><polygon points="480,330 470.3173521248287,332.4992659173127 472.02342731419293,323.96888997049166" fill="#555555"/></g>
+<g id="edge-E03"><polyline points="350,480 380,425 480,370" fill="none" stroke="#555555" stroke-width="2"/><polygon points="480,370 474.20631970389655,378.1506606251606 470.0139587760393,370.52818621087465" fill="#555555"/></g>
+<g id="edge-E04"><polyline points="630,345 680,370 730,430" fill="none" stroke="#555555" stroke-width="2"/><polygon points="730,430 720.8939803315504,425.86715524150617 727.5769759154641,420.2979922549114" fill="#555555"/></g>
+<g id="edge-E05"><polyline points="855,485 920,485 920,610" fill="none" stroke="#555555" stroke-width="2"/><polygon points="920,610 915.6503446588877,600.9955289764732 924.3496553411123,600.9955289764732" fill="#555555"/></g>
+<g id="edge-E06"><polyline points="755,550 715,680" fill="none" stroke="#555555" stroke-width="2"/><polygon points="715,680 713.4907782340763,670.1145435279263 721.8053967744972,672.6728876942097" fill="#555555"/></g>
+<g id="edge-E07"><polyline points="630,745 545,825" fill="none" stroke="#555555" stroke-width="2"/><polygon points="545,825 548.5759555098979,815.6612344396473 554.5381559571716,821.9960724148756" fill="#555555"/></g>
+<g id="edge-E08"><polyline points="410,980 440,900" fill="none" stroke="#555555" stroke-width="2"/><polygon points="440,900 440.91102835278883,909.9584149009978 432.76560993628385,906.9038829948084" fill="#555555"/></g>
+<g id="edge-E09"><polyline points="390,845 305,755" fill="none" stroke="#555555" stroke-width="2"/><polygon points="305,755 314.34493834869056,758.5597931483686 308.02042506459617,764.5329445833468" fill="#555555"/></g>
+<g id="edge-E10"><polyline points="225,690 240,565" fill="none" stroke="#555555" stroke-width="2" stroke-dasharray="6 4"/><polygon points="240,565 243.24583235694098,574.4585713673173 234.6084882697583,573.4220900768554" fill="#555555"/></g>
+<g id="edge-E11"><polyline points="855,530 815,590 815,930 750,930 750,960" fill="none" stroke="#555555" stroke-width="2" stroke-dasharray="6 4"/><polygon points="750,960 745.6503446588877,950.9955289764732 754.3496553411123,950.9955289764732" fill="#555555"/></g>
+<g id="edge-E12"><polyline points="910,705 910,760" fill="none" stroke="#555555" stroke-width="2"/><polygon points="910,760 905.6503446588877,750.9955289764732 914.3496553411123,750.9955289764732" fill="#555555"/></g>
+<g id="edge-E13"><polyline points="910,855 910,910" fill="none" stroke="#555555" stroke-width="2"/><polygon points="910,910 905.6503446588877,900.9955289764732 914.3496553411123,900.9955289764732" fill="#555555"/></g>
+<rect id="node-N01" x="35" y="230" width="145" height="110" fill="#eeeeee" stroke="#999999"/>
+<text x="43" y="251" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N01 五粮原料</text>
+<text x="43" y="285" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">五种原料小图</text>
+<text x="43" y="326" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N03" x="230" y="255" width="150" height="110" fill="#eeeeee" stroke="#999999"/>
+<text x="238" y="276" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N03 甄选与破碎</text>
+<text x="238" y="310" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">人物＋粮粒小图</text>
+<text x="238" y="351" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N05" x="480" y="280" width="150" height="110" fill="#eeeeee" stroke="#999999"/>
+<text x="488" y="301" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N05 配醅</text>
+<text x="488" y="335" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">混合操作小图</text>
+<text x="488" y="376" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N06" x="690" y="430" width="165" height="120" fill="#eeeeee" stroke="#999999"/>
+<text x="698" y="451" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N06 混蒸混烧</text>
+<text x="698" y="485" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">甑＋加热小图</text>
+<text x="698" y="536" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N08" x="630" y="680" width="155" height="110" fill="#eeeeee" stroke="#999999"/>
+<text x="638" y="701" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N08 出甑与摊凉</text>
+<text x="638" y="735" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">摊凉操作小图</text>
+<text x="638" y="776" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N09" x="390" y="790" width="155" height="110" fill="#eeeeee" stroke="#999999"/>
+<text x="398" y="811" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N09 加曲</text>
+<text x="398" y="845" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">撒曲操作小图</text>
+<text x="398" y="886" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N10" x="150" y="690" width="155" height="110" fill="#eeeeee" stroke="#999999"/>
+<text x="158" y="711" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N10 入池发酵</text>
+<text x="158" y="745" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">封窖操作小图</text>
+<text x="158" y="786" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N04" x="200" y="455" width="150" height="110" fill="#eeeeee" stroke="#999999"/>
+<text x="208" y="476" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N04 上轮酒醅出池</text>
+<text x="208" y="510" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">出池操作小图</text>
+<text x="208" y="551" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N02" x="340" y="980" width="140" height="95" fill="#eeeeee" stroke="#999999"/>
+<text x="348" y="1001" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N02 酒曲</text>
+<text x="348" y="1035" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">曲块放大图</text>
+<text x="348" y="1061" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N07" x="845" y="610" width="130" height="95" fill="#eeeeee" stroke="#999999"/>
+<text x="853" y="631" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N07 摘取原酒</text>
+<text x="853" y="665" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">接酒小图</text>
+<text x="853" y="691" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N11" x="845" y="760" width="130" height="95" fill="#eeeeee" stroke="#999999"/>
+<text x="853" y="781" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N11 分级贮存</text>
+<text x="853" y="815" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">酒坛小图</text>
+<text x="853" y="841" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N12" x="845" y="910" width="130" height="95" fill="#eeeeee" stroke="#999999"/>
+<text x="853" y="931" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N12 勾调灌装</text>
+<text x="853" y="965" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">瓶罐小图</text>
+<text x="853" y="991" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="node-N13" x="630" y="960" width="155" height="100" fill="#eeeeee" stroke="#999999"/>
+<text x="638" y="981" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">N13 部分丢糟</text>
+<text x="638" y="1015" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">退出小图</text>
+<text x="638" y="1046" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777777">插画占位 / 非成品</text>
+<rect id="hero" x="360" y="460" width="275" height="180" fill="#f6f6f6" stroke="#999999"/>
+<text x="387" y="509" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#222222">中心剖面插画预留</text>
+<text x="387" y="544" font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#222222">窖泥 / 酒醅 / 封窖</text>
+<text x="387" y="583" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">无数量编码；不覆盖箭头</text>
+<text x="850" y="567" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">原酒 →</text>
+<text x="700" y="615" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">酒醅 ↓</text>
+<text x="650" y="920" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">部分退出</text>
+<text x="71" y="865" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">发酵成熟后</text>
+<text x="71" y="890" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">回到下一轮出池</text>
+<text x="35" y="1093" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">实线＝去向；虚线＝回返或退出（见文字）。旁注引线无箭头。</text>
+<text x="35" y="1134" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#222222">③ 深入读：工序解释与术语</text>
+<rect id="details" x="35" y="1160" width="530" height="380" fill="#fafafa" stroke="#999999"/>
+<rect id="glossary" x="590" y="1160" width="385" height="380" fill="#fafafa" stroke="#999999"/>
+<text x="48" y="1188" font-family="Microsoft YaHei,sans-serif" font-size="17" fill="#222222">按工序补充细节（等宽条目，不是统计条形图）</text>
+<text x="49" y="1228" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">原料</text>
+<text x="154" y="1226" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">多粮配方，高粱并非唯一原料。F02/F03</text>
+<text x="49" y="1265" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">配醅</text>
+<text x="154" y="1263" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">新粮、辅料与出池酒醅结合。F08</text>
+<text x="49" y="1302" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">混蒸混烧</text>
+<text x="154" y="1300" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">粮食蒸煮与蒸馏在甑内结合。F09</text>
+<text x="49" y="1339" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">取酒</text>
+<text x="154" y="1337" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">蒸汽冷凝取得原酒。F10/F17</text>
+<text x="49" y="1376" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">摊凉加曲</text>
+<text x="154" y="1374" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">先降温，再加入酒曲。F11</text>
+<text x="49" y="1413" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">入池发酵</text>
+<text x="154" y="1411" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">入池后封池；成熟再出池。F12/F13</text>
+<text x="49" y="1450" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">部分丢糟</text>
+<text x="154" y="1448" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">只示意退出，不解释成质量比例。F14</text>
+<text x="49" y="1487" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#222222">贮存与后续</text>
+<text x="154" y="1485" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#222222">分级贮存；通用后续勾调灌装。F15/F19</text>
+<text x="604" y="1189" font-family="Microsoft YaHei,sans-serif" font-size="18" fill="#222222">术语与机制（不是词频云）</text>
+<text x="605" y="1228" font-family="Microsoft YaHei,sans-serif" font-size="18" fill="#222222">酒醅</text>
+<text x="605" y="1252" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">含粮食固形物的发酵物料</text>
+<text x="605" y="1271" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">连接出池、蒸馏与下一轮</text>
+<text x="605" y="1306" font-family="Microsoft YaHei,sans-serif" font-size="18" fill="#222222">酒曲</text>
+<text x="605" y="1330" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">参与糖化与发酵</text>
+<text x="605" y="1349" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">局部图示，非配比图</text>
+<text x="605" y="1384" font-family="Microsoft YaHei,sans-serif" font-size="18" fill="#222222">原酒</text>
+<text x="605" y="1408" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">蒸馏接取的酒</text>
+<text x="605" y="1427" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">与回窖的酒醅分开</text>
+<text x="605" y="1462" font-family="Microsoft YaHei,sans-serif" font-size="18" fill="#222222">发酵 / 蒸馏</text>
+<text x="605" y="1486" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">产生酒精 / 分离富集</text>
+<text x="605" y="1505" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#666666">不是同一步操作</text>
+<text x="35" y="1577" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#222222">来源：S01中国非遗网 · S02商务部 · S03人民网 · S04市场监管总局 · S05综述</text>
+<text x="35" y="1604" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">口径：工艺关系示意，不表示时长、比例、产量；不同酒厂存在差异。</text>
+<text x="35" y="1629" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#222222">作者：待确认署名    ｜    本轮结构待人工前检；不作为成品提交</text>
+</svg>
