@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="190" viewBox="0 0 180 190" role="img" aria-labelledby="title desc">
+  <title id="title">窖池图符</title><desc id="desc">简化的入池发酵容器剖面示意，不表示实际尺寸或装料量。</desc>
+  <style>.line{fill:none;stroke:#1F2827;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.fill{fill:#fff;stroke:#1F2827;stroke-width:4}.text{font:600 24px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#1F2827;text-anchor:middle}</style>
+  <rect width="180" height="190" rx="8" fill="#FAF9F4"/>
+  <path class="fill" d="M26 57H154L142 137H38Z"/><path class="line" d="M26 57L42 47H138L154 57"/>
+  <path class="line" d="M43 95Q58 84 73 95T103 95T133 95"/>
+  <path class="line" d="M45 112Q60 101 75 112T105 112T135 112"/>
+  <text class="text" x="90" y="174">窖池</text>
+</svg>

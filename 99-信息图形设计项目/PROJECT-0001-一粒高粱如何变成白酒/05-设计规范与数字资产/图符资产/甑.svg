@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="190" viewBox="0 0 180 190" role="img" aria-labelledby="title desc">
+  <title id="title">甑图符</title><desc id="desc">简化的蒸煮蒸馏容器轮廓，用于标识上甑混蒸混烧环节。</desc>
+  <style>.line{fill:none;stroke:#1F2827;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.fill{fill:#fff;stroke:#1F2827;stroke-width:4}.text{font:600 24px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#1F2827;text-anchor:middle}</style>
+  <rect width="180" height="190" rx="8" fill="#FAF9F4"/>
+  <path class="line" d="M55 42Q45 30 56 18M90 42Q80 30 91 18M125 42Q115 30 126 18"/>
+  <ellipse class="fill" cx="90" cy="71" rx="59" ry="14"/>
+  <path class="fill" d="M31 71V119Q31 134 90 134Q149 134 149 119V71"/>
+  <ellipse class="line" cx="90" cy="119" rx="59" ry="14"/>
+  <path class="line" d="M27 94H17M153 94H163"/>
+  <text class="text" x="90" y="174">甑</text>
+</svg>
