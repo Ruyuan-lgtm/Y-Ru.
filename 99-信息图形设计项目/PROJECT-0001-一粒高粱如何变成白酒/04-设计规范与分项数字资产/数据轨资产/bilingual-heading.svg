@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 271 480"><defs>
+<linearGradient id="gold"><stop stop-color="#b64429"/><stop offset=".55" stop-color="#e68633"/><stop offset="1" stop-color="#f1bd51"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".47" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+<pattern id="paper" width="170" height="170" patternUnits="userSpaceOnUse"><rect width="170" height="170" fill="#faf7f2"/><rect width="170" height="170" filter="url(#grain)" opacity=".105"/></pattern>
+<style>text{font-family:"Microsoft YaHei",sans-serif;fill:#24262a}.song{font-family:"Noto Serif SC",SimSun,serif;font-weight:800}.num{font-family:Consolas,monospace;font-weight:bold}.muted{fill:#55585c}.white{fill:white}.ink{fill:#253346}.red{fill:#a4432c}</style>
+</defs><g id="bilingual-heading" aria-label="一粒高粱如何变成白酒？">
+<style>
+#bilingual-heading .display{font:900 54px "Noto Serif SC",SimSun,serif;fill:#161718;letter-spacing:1px}
+#bilingual-heading .subtitle{font:italic 17px Georgia,"Times New Roman",serif;fill:#808080}
+#bilingual-heading .cn{font:500 14px "Noto Serif SC",SimSun,serif;fill:#373636}
+#bilingual-heading .en{font:13px Georgia,"Times New Roman",serif;fill:#767674}
+</style>
+<path fill="url(#paper)" d="M0 0H271V177H232V233H265V272H230V338H224V358H206V423H198V447H151V480H0Z"/>
+<text class="display" x="23" y="66">一粒高粱<tspan x="23" y="123">如何变成</tspan><tspan x="23" y="180">白酒？</tspan></text>
+<text class="subtitle" x="25" y="206">How Does a Grain of<tspan x="25" y="228">Sorghum Become Baijiu?</tspan></text>
+<rect x="25" y="242" width="39" height="2" fill="url(#gold)"/>
+<text class="cn" x="25" y="263">以传统浓香型固态酿造为例</text>
+<text class="cn" x="25" y="291">新粮与上一轮酒醅配合，<tspan x="25" y="314">经过蒸馏，原酒与酒醅</tspan><tspan x="25" y="337">各走一路。原酒分级贮存，</tspan><tspan x="25" y="360">酒醅摊凉加曲后入窖发酵，</tspan><tspan x="25" y="383">再参与下一轮配醅。</tspan></text>
+<text class="en" x="25" y="405">After distillation, the spirit<tspan x="25" y="421">is graded and stored. The</tspan><tspan x="25" y="437">mash ferments again</tspan><tspan x="25" y="453">with added starter.</tspan></text>
+</g></svg>
