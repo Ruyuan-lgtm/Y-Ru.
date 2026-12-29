@@ -1,0 +1,22 @@
+record_id,fact_id,source_id,url,访问日期,定位,核验对象,结果,执行者
+R01,F01,S01,https://www.ihchina.cn/project_details/23773.html,2026-12-25,技艺概述第二段,浓香型归属,支持现行概括,AI网页比对；非人工终审
+R02,F02,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺总述,原粮种类,支持现行概括,AI网页比对；非人工终审
+R03,F03,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺总述,高粱属于案例原粮,支持现行概括,AI网页比对；非人工终审
+R04,F03,S03,https://finance.people.com.cn/n1/2023/1107/c1004-40112905.html,2026-12-25,原粮选品段,报道列举原粮,支持现行概括,AI网页比对；非人工终审
+R05,F04,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺总述,辅料,支持现行概括,AI网页比对；非人工终审
+R06,F05,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺总述,曲的作用,支持现行概括,AI网页比对；非人工终审
+R07,F06,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺第3项,处理原料,支持现行概括,AI网页比对；非人工终审
+R08,F07,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺第4项,出池,支持现行概括,AI网页比对；非人工终审
+R09,F08,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺第5项,配合物料,支持现行概括,AI网页比对；非人工终审
+R10,F09,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺第6项,甑内合并操作,支持现行概括,AI网页比对；非人工终审
+R11,F10,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺第7项,摘酒,支持现行概括,AI网页比对；非人工终审
+R12,F11,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺第8及9项,出甑降温加曲,支持现行概括,AI网页比对；非人工终审
+R13,F12,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺第10项,封池,支持现行概括,AI网页比对；非人工终审
+R14,F13,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺第10项末句,后续循环,支持现行概括,AI网页比对；非人工终审
+R15,F14,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺总述,老五甑退出部分,支持现行概括,AI网页比对；非人工终审
+R16,F15,S01,https://www.ihchina.cn/project_details/23773.html,2026-12-25,技艺概述第二段,分级贮存,支持现行概括,AI网页比对；非人工终审
+R17,F15,S02,https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/0fc2694c698849a8bf4f6a301e473061,2026-12-25,制作工艺总述,不同级别原酒贮存,支持现行概括,AI网页比对；非人工终审
+R18,F16,S01,https://www.ihchina.cn/project_details/23773.html,2026-12-25,技艺概述第二段,案例发酵期,支持现行概括,AI网页比对；非人工终审
+R19,F17,S03,https://finance.people.com.cn/n1/2023/1107/c1004-40112905.html,2026-12-25,报道上甑段,蒸汽冷凝,支持现行概括,AI网页比对；非人工终审
+R20,F18,S05,https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.00671/full,2026-12-25,Introduction及Microbial Diversity of Daqu,大曲与酶,支持现行概括,AI网页比对；非人工终审
+R21,F19,S04,https://www.samr.gov.cn/spscs/tzgg/art/2023/art_c7f0624fa4fe46daa509549b5ba85ab3.html,2026-12-25,白酒细则二（一）,通用流程,支持现行概括,AI网页比对；非人工终审

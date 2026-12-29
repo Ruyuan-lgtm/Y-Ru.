@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="220" viewBox="0 0 650 220" role="img" aria-labelledby="title desc">
+  <title id="title">流程箭头组件</title><desc id="desc">原酒路径为暖色实线，酒醅加工为冷色实线，进入下一轮的回环为冷色虚线；颜色始终有文字和线型辅助。</desc>
+  <defs><marker id="warmArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9B3E17"/></marker><marker id="coolArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1B6864"/></marker></defs>
+  <style>.text{font:20px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#1F2827}.warm{fill:none;stroke:#9B3E17;stroke-width:3}.cool{fill:none;stroke:#1B6864;stroke-width:3}.loop{stroke-dasharray:10 7}</style>
+  <rect width="650" height="220" rx="8" fill="#FAF9F4"/>
+  <text class="text" x="35" y="53">原酒去向</text><path class="warm" d="M195 46H565" marker-end="url(#warmArrow)"/>
+  <text class="text" x="35" y="110">酒醅加工</text><path class="cool" d="M195 103H565" marker-end="url(#coolArrow)"/>
+  <text class="text" x="35" y="167">进入下一轮</text><path class="cool loop" d="M195 160H565" marker-end="url(#coolArrow)"/>
+  <text class="text" x="35" y="202" style="font-size:15px">线条宽度只表示路径类别，不表示物料数量。</text>
+</svg>

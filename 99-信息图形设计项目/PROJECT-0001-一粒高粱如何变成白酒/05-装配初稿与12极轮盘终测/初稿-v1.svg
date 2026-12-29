@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1700" viewBox="0 0 1000 1700"><title>一粒高粱如何变成白酒？</title><desc>传统浓香型固态酿造工艺关系示意。可编辑文字、路径及独立链接插画；不编码时间、比例或产量。</desc><defs><marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#5B8B98"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#B66A60"/></marker></defs><rect width="1000" height="1700" fill="white"/>
+<text x="35" y="51" font-family="Noto Serif SC" font-size="43" font-weight="700" fill="#28343F" text-anchor="start">一粒高粱如何变成白酒？</text>
+<text x="36" y="86" font-family="Microsoft YaHei" font-size="19" font-weight="400" fill="#28343F" text-anchor="start">从粮食中的淀粉，到发酵产生的酒精，再到蒸馏取得的原酒。</text>
+<path d="M35,107 L975,107" fill="none" stroke="#28343F" stroke-width="1"/>
+<text x="35" y="136" font-family="Noto Serif SC" font-size="23" font-weight="600" fill="#28343F" text-anchor="start">传统浓香型 · 固态酿造</text>
+<text x="35" y="165" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#28343F" text-anchor="start">高粱是故事主角，实际可采用多粮配方。</text>
+<text x="35" y="186" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#28343F" text-anchor="start">这不是一次直线旅行：原酒去贮存，酒醅进入下一轮。</text>
+<text x="655" y="137" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">读图方向</text>
+<text x="655" y="160" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">先看粮食进入，再沿蓝线理解酒醅循环；</text>
+<text x="655" y="181" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">红线将蒸馏得到的原酒引向贮存。</text>
+<path id="E01" d="M180 285 Q206 285 230 310" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E02" d="M380 310 Q430 310 480 330" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E03" d="M350 480 Q380 425 480 370" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E04" d="M630 345 Q800 350 800 430" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E05" d="M855 485 L920 485 L920 610" fill="none" stroke="#B66A60" stroke-width="1.8"  marker-end="url(#arrow-red)"/>
+<path id="E06" d="M775 580 Q755 630 715 680" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E07" d="M630 745 Q590 770 545 825" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E08" d="M410 980 Q560 960 560 855" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E09" d="M390 845 Q335 815 305 755" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E10" d="M185 690 Q140 605 190 520" fill="none" stroke="#5B8B98" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow-blue)"/>
+<path id="E11" d="M855 530 L815 590 L815 930 L750 930 L750 960" fill="none" stroke="#5B8B98" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow-blue)"/>
+<path id="E12" d="M965 705 L965 755" fill="none" stroke="#B66A60" stroke-width="1.8"  marker-end="url(#arrow-red)"/>
+<path id="E13" d="M965 855 L965 905" fill="none" stroke="#B66A60" stroke-width="1.8"  marker-end="url(#arrow-red)"/>
+<g id="node-N01">
+<text x="35.0" y="221.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#28343F" text-anchor="start">五粮原料</text>
+<image id="illustration-N01" x="35.0" y="230.0" width="145.0" height="110.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N01.png"/>
+<text x="35.0" y="355.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">高粱／大米／糯米</text>
+<text x="35.0" y="371.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">小麦／玉米</text>
+</g>
+<g id="node-N03">
+<text x="230.0" y="246.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#28343F" text-anchor="start">甄选 · 破碎</text>
+<image id="illustration-N03" x="230.0" y="255.0" width="150.0" height="110.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N03.png"/>
+<text x="230.0" y="380.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">适度破碎，利于后续蒸煮</text>
+</g>
+<g id="node-N05">
+<text x="480.0" y="271.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#28343F" text-anchor="start">配醅</text>
+<image id="illustration-N05" x="480.0" y="280.0" width="150.0" height="110.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N05.png"/>
+<text x="480.0" y="405.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">新粮、辅料与酒醅结合</text>
+</g>
+<g id="node-N06">
+<text x="690.0" y="421.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#28343F" text-anchor="start">混蒸混烧</text>
+<image id="illustration-N06" x="690.0" y="430.0" width="165.0" height="120.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N06-v2.png"/>
+<text x="690.0" y="565.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">蒸煮粮食，同时蒸馏取酒</text>
+</g>
+<g id="node-N08">
+<text x="630.0" y="671.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#28343F" text-anchor="start">出甑 · 摊凉</text>
+<image id="illustration-N08" x="630.0" y="680.0" width="155.0" height="110.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N08.png"/>
+<text x="630.0" y="805.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">散热降温，为加曲准备</text>
+</g>
+<g id="node-N09">
+<text x="390.0" y="781.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#28343F" text-anchor="start">加曲</text>
+<image id="illustration-N09" x="390.0" y="790.0" width="155.0" height="110.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N09-v2.png"/>
+<text x="390.0" y="915.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">加入酒曲并拌匀</text>
+</g>
+<g id="node-N10">
+<text x="150.0" y="681.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#28343F" text-anchor="start">入池发酵</text>
+<image id="illustration-N10" x="150.0" y="690.0" width="155.0" height="110.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N10.png"/>
+<text x="150.0" y="815.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">固态发酵，成熟后再出池</text>
+</g>
+<g id="node-N04">
+<text x="200.0" y="446.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#28343F" text-anchor="start">上轮酒醅出池</text>
+<image id="illustration-N04" x="200.0" y="455.0" width="150.0" height="110.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N04.png"/>
+<text x="200.0" y="580.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">成熟酒醅起出</text>
+<text x="200.0" y="596.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">送入新一轮配醅</text>
+</g>
+<g id="node-N02">
+<text x="340.0" y="971.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#28343F" text-anchor="start">酒曲</text>
+<image id="illustration-N02" x="340.0" y="980.0" width="140.0" height="95.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N02.png"/>
+<text x="340.0" y="1090.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">带入微生物与酶</text>
+</g>
+<g id="node-N07">
+<text x="845.0" y="601.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#B66A60" text-anchor="start">摘取原酒</text>
+<image id="illustration-N07" x="845.0" y="610.0" width="130.0" height="95.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N07.png"/>
+<text x="845.0" y="720.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">蒸汽冷凝后接取</text>
+</g>
+<g id="node-N11">
+<text x="845.0" y="751.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#B66A60" text-anchor="start">分级贮存</text>
+<image id="illustration-N11" x="845.0" y="760.0" width="130.0" height="95.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N11.png"/>
+<text x="845.0" y="870.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">按质分级后贮存</text>
+</g>
+<g id="node-N12">
+<text x="845.0" y="901.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#B66A60" text-anchor="start">勾调 · 灌装</text>
+<image id="illustration-N12" x="845.0" y="910.0" width="130.0" height="95.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N12.png"/>
+<text x="845.0" y="1020.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">通用后续工序示意</text>
+</g>
+<g id="node-N13">
+<text x="630.0" y="951.0" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#28343F" text-anchor="start">部分丢糟</text>
+<image id="illustration-N13" x="630.0" y="960.0" width="155.0" height="100.0" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/N13.png"/>
+<text x="630.0" y="1075.0" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">一部分酒糟退出循环</text>
+</g>
+<image id="illustration-hero" x="350" y="450" width="295" height="197" preserveAspectRatio="xMidYMid meet" xlink:href="../04-设计规范与分项数字资产/画风轨资产/hero.png"/>
+<text x="365" y="431" font-family="Noto Serif SC" font-size="19" font-weight="600" fill="#28343F" text-anchor="start">窖池内部 · 结构示意</text>
+<text x="420" y="664" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">封窖后进行固态发酵</text>
+<path d="M460,498 L410,477" fill="none" stroke="#28343F" stroke-width="0.7"/>
+<text x="365" y="477" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">封窖层</text>
+<path d="M396,565 L356,586" fill="none" stroke="#28343F" stroke-width="0.7"/>
+<text x="327" y="600" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">窖泥</text>
+<path d="M550,560 L618,583" fill="none" stroke="#28343F" stroke-width="0.7"/>
+<text x="605" y="600" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#28343F" text-anchor="start">酒醅</text>
+<text x="857" y="566" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#B66A60" text-anchor="start">原酒</text>
+<text x="757" y="629" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">酒醅</text>
+<text x="50" y="612" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#5B8B98" text-anchor="start">发酵成熟后</text>
+<text x="50" y="633" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#5B8B98" text-anchor="start">返回下一轮出池</text>
+<text x="666" y="919" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#5B8B98" text-anchor="start">部分退出</text>
+<text x="50" y="953" font-family="Noto Serif SC" font-size="21" font-weight="600" fill="#28343F" text-anchor="start">两条去向</text>
+<text x="50" y="982" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">酒醅：保留固形物，继续循环。</text>
+<text x="50" y="1003" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">原酒：从蒸馏支路进入贮存。</text>
+<text x="50" y="1024" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">不是把同一批原酒倒回窖池。</text>
+<path d="M35,1100 L975,1100" fill="none" stroke="#28343F" stroke-width="0.7"/>
+<text x="35" y="1134" font-family="Noto Serif SC" font-size="24" font-weight="600" fill="#28343F" text-anchor="start">深入读：每道工序改变了什么？</text>
+<text x="35" y="1157" font-family="Microsoft YaHei" font-size="11" font-weight="400" fill="#5B8B98" text-anchor="start">实线＝物料去向；虚线＝回返或退出。插画与箭头均不表示时长、比例或产量。</text>
+<text x="35" y="1194" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#28343F" text-anchor="start">工序细读</text>
+<text x="590" y="1194" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#28343F" text-anchor="start">四个关键词</text>
+<text x="35" y="1225" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">01 原料</text>
+<text x="163" y="1225" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">多粮配方，高粱并非唯一原料。</text>
+<path d="M35,1238 L550,1238" fill="none" stroke="#DDD4C4" stroke-width="0.7"/>
+<text x="35" y="1263" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">02 配醅</text>
+<text x="163" y="1263" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">新粮、辅料与出池酒醅结合。</text>
+<path d="M35,1276 L550,1276" fill="none" stroke="#DDD4C4" stroke-width="0.7"/>
+<text x="35" y="1301" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">03 混蒸混烧</text>
+<text x="163" y="1301" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">蒸煮与蒸馏在甑内结合。</text>
+<path d="M35,1314 L550,1314" fill="none" stroke="#DDD4C4" stroke-width="0.7"/>
+<text x="35" y="1339" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">04 取酒</text>
+<text x="163" y="1339" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">蒸汽冷凝取得原酒，分流去贮存。</text>
+<path d="M35,1352 L550,1352" fill="none" stroke="#DDD4C4" stroke-width="0.7"/>
+<text x="35" y="1377" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">05 摊凉加曲</text>
+<text x="163" y="1377" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">先散热降温，再加入酒曲拌匀。</text>
+<path d="M35,1390 L550,1390" fill="none" stroke="#DDD4C4" stroke-width="0.7"/>
+<text x="35" y="1415" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">06 入池发酵</text>
+<text x="163" y="1415" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">封池发酵；成熟后出池，重新配醅。</text>
+<path d="M35,1428 L550,1428" fill="none" stroke="#DDD4C4" stroke-width="0.7"/>
+<text x="35" y="1453" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">07 部分丢糟</text>
+<text x="163" y="1453" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">部分酒糟退出，不据此推断质量比例。</text>
+<path d="M35,1466 L550,1466" fill="none" stroke="#DDD4C4" stroke-width="0.7"/>
+<text x="35" y="1491" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#5B8B98" text-anchor="start">08 贮存与后续</text>
+<text x="163" y="1491" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">分级贮存，再进入勾调、灌装。</text>
+<path d="M35,1504 L550,1504" fill="none" stroke="#DDD4C4" stroke-width="0.7"/>
+<text x="590" y="1225" font-family="Noto Serif SC" font-size="18" font-weight="600" fill="#28343F" text-anchor="start">酒醅</text>
+<text x="590" y="1249" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">含粮食固形物的发酵物料。</text>
+<text x="590" y="1268" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">连接出池、蒸馏与下一轮。</text>
+<text x="590" y="1302" font-family="Noto Serif SC" font-size="18" font-weight="600" fill="#28343F" text-anchor="start">酒曲</text>
+<text x="590" y="1326" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">带入微生物与酶，参与糖化和发酵。</text>
+<text x="590" y="1345" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">酶帮助淀粉转化，微生物参与发酵。</text>
+<text x="590" y="1379" font-family="Noto Serif SC" font-size="18" font-weight="600" fill="#28343F" text-anchor="start">原酒</text>
+<text x="590" y="1403" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">蒸馏冷凝接取的酒。</text>
+<text x="590" y="1422" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">与返回窖池的酒醅分别流向不同工序。</text>
+<text x="590" y="1456" font-family="Noto Serif SC" font-size="18" font-weight="600" fill="#28343F" text-anchor="start">发酵 ≠ 蒸馏</text>
+<text x="590" y="1480" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">发酵产生酒精；蒸馏分离、富集酒精。</text>
+<text x="590" y="1499" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#28343F" text-anchor="start">蒸馏并不是凭空制造酒精。</text>
+<path d="M35,1545 L975,1545" fill="none" stroke="#28343F" stroke-width="0.7"/>
+<text x="35" y="1572" font-family="Noto Serif SC" font-size="21" font-weight="600" fill="#5B8B98" text-anchor="start">淀粉 → 糖 → 酒精</text>
+<text x="350" y="1570" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#28343F" text-anchor="start">糖化与发酵可交织进行；此处仅作原理简图。</text>
+<text x="35" y="1604" font-family="Microsoft YaHei" font-size="10" font-weight="400" fill="#28343F" text-anchor="start">资料：中国非遗网 · 商务部老字号数字博物馆 · 人民网 · 市场监管总局 · Frontiers综述</text>
+<text x="35" y="1625" font-family="Microsoft YaHei" font-size="10" font-weight="400" fill="#28343F" text-anchor="start">适用范围：传统浓香型固态酿造工艺示意，不同酒厂存在差异。人物、器物与窖池均非历史复原或测量图。</text>
+<text x="35" y="1646" font-family="Microsoft YaHei" font-size="10" font-weight="400" fill="#28343F" text-anchor="start">设计：作者署名待确认　｜　课程装配初稿 v1　｜　待人工12极终测</text>
+<text x="35" y="1670" font-family="Microsoft YaHei" font-size="10" font-weight="400" fill="#28343F" text-anchor="start">数据来源、口径与逐项事实引用详见同项目02目录；插画单独保存，正文与流程路径可编辑。</text>
+</svg>

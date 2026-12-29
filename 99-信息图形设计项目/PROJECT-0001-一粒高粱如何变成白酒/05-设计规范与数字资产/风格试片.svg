@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 900 370" role="img" aria-labelledby="title desc">
+  <title id="title">阶段06工艺科普风格试片</title>
+  <desc id="desc">展示暖白背景、工艺节点、原酒暖色实线路径和酒醅冷色虚线回环的局部样式。</desc>
+  <defs>
+    <marker id="warmArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9B3E17"/></marker>
+    <marker id="coolArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1B6864"/></marker>
+    <style>.bg{fill:#FAF9F4}.ink{fill:#1F2827}.title{font:700 42px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif}.sub{font:400 20px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif}.node{fill:#fff;stroke:#1F2827;stroke-width:2}.label{font:600 23px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;text-anchor:middle}.note{font:400 17px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;text-anchor:middle}.line{stroke:#C8CBC5;stroke-width:1}.warm{fill:none;stroke:#9B3E17;stroke-width:3;marker-end:url(#warmArrow)}.cool{fill:none;stroke:#1B6864;stroke-width:3;stroke-dasharray:10 7;marker-end:url(#coolArrow)}.warmText{fill:#9B3E17}.coolText{fill:#1B6864}</style>
+  </defs>
+  <rect class="bg" width="900" height="370"/>
+  <text class="title ink" x="42" y="66">一粒高粱如何变成白酒？</text>
+  <text class="sub ink" x="42" y="101">字阶、节点、两条路径的局部试片</text>
+  <path class="line" d="M42 128H858"/>
+  <rect class="node" x="42" y="174" width="220" height="105" rx="4"/>
+  <text class="label ink" x="152" y="216">上甑混蒸混烧</text><text class="note ink" x="152" y="248">蒸煮与蒸馏</text>
+  <path class="warm" d="M262 205H480"/>
+  <path class="cool" d="M262 248H370V291H480"/>
+  <rect class="node" x="480" y="165" width="210" height="76" rx="4"/>
+  <text class="label warmText" x="585" y="212">原酒去贮存</text>
+  <rect class="node" x="480" y="253" width="210" height="76" rx="4"/>
+  <text class="label coolText" x="585" y="300">酒醅进下一轮</text>
+  <text class="note ink" x="772" y="216">实线＋文字</text>
+  <text class="note ink" x="772" y="301">虚线＋文字</text>
+  <path class="line" d="M42 348H858"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1700" viewBox="0 0 1000 1700"><title>一粒高粱如何变成白酒？</title><desc>传统浓香型固态酿造工艺关系示意。可编辑文字、路径及独立链接插画；不编码时间、比例或产量。</desc><defs><marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#5B8B98"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#B66A60"/></marker></defs><rect width="1000" height="1700" fill="white"/><path id="E01" d="M180 285 Q206 285 230 310" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E02" d="M380 310 Q430 310 480 330" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E03" d="M350 480 Q380 425 480 370" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E04" d="M630 345 Q800 350 800 430" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E05" d="M855 485 L920 485 L920 610" fill="none" stroke="#B66A60" stroke-width="1.8"  marker-end="url(#arrow-red)"/>
+<path id="E06" d="M775 580 Q755 630 715 680" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E07" d="M630 745 Q590 770 545 825" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E08" d="M410 980 Q560 960 560 855" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E09" d="M390 845 Q335 815 305 755" fill="none" stroke="#5B8B98" stroke-width="1.8"  marker-end="url(#arrow-blue)"/>
+<path id="E10" d="M185 690 Q140 605 190 520" fill="none" stroke="#5B8B98" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow-blue)"/>
+<path id="E11" d="M855 530 L815 590 L815 930 L750 930 L750 960" fill="none" stroke="#5B8B98" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow-blue)"/>
+<path id="E12" d="M965 705 L965 755" fill="none" stroke="#B66A60" stroke-width="1.8"  marker-end="url(#arrow-red)"/>
+<path id="E13" d="M965 855 L965 905" fill="none" stroke="#B66A60" stroke-width="1.8"  marker-end="url(#arrow-red)"/></svg>

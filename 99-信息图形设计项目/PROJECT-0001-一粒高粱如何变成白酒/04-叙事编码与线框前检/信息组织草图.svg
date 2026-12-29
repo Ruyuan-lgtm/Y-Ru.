@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">一粒高粱如何变成白酒：阶段05黑白信息组织草图</title>
+  <desc id="desc">五粮和上轮酒醅汇入配醅。蒸馏后原酒去分级贮存与后续工序，酒醅摊凉加曲、入池发酵，并返回下一轮。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#222"/></marker>
+    <marker id="loopArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#666"/></marker>
+    <style>
+      .bg{fill:#fff}.rule{stroke:#222;stroke-width:2}.box{fill:#fff;stroke:#222;stroke-width:2}.label{font:600 27px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#111;text-anchor:middle}.sub{font:17px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#444;text-anchor:middle}.title{font:700 48px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#111}.deck{font:22px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#333}.small{font:17px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#444}.tag{font:600 19px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#222}.flow{fill:none;stroke:#222;stroke-width:3;marker-end:url(#arrow)}.loop{fill:none;stroke:#666;stroke-width:3;stroke-dasharray:11 8;marker-end:url(#loopArrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="980"/>
+  <text class="title" x="70" y="86">一粒高粱如何变成白酒？</text>
+  <text class="deck" x="70" y="132">从五粮配醅到蒸馏、发酵，看原酒与酒醅如何各走一路。</text>
+  <path class="rule" d="M70 165H1530"/>
+  <text class="tag" x="70" y="205">本轮工艺</text>
+  <text class="tag" x="1250" y="205">原酒的去向</text>
+
+  <rect class="box" x="70" y="235" width="200" height="95"/>
+  <text class="label" x="170" y="276">五粮原料</text><text class="sub" x="170" y="307">高粱等五种粮食</text>
+  <rect class="box" x="330" y="235" width="200" height="95"/>
+  <text class="label" x="430" y="276">甄选与破碎</text><text class="sub" x="430" y="307">处理新原料</text>
+  <rect class="box" x="650" y="235" width="200" height="95"/>
+  <text class="label" x="750" y="276">配醅</text><text class="sub" x="750" y="307">新原料＋上轮酒醅</text>
+  <rect class="box" x="950" y="235" width="200" height="95"/>
+  <text class="label" x="1050" y="276">上甑混蒸混烧</text><text class="sub" x="1050" y="307">蒸煮与蒸馏</text>
+  <rect class="box" x="1250" y="235" width="200" height="95"/>
+  <text class="label" x="1350" y="276">摘取原酒</text><text class="sub" x="1350" y="307">蒸馏取酒</text>
+
+  <path class="flow" d="M270 282H330"/><path class="flow" d="M530 282H650"/><path class="flow" d="M850 282H950"/><path class="flow" d="M1150 282H1250"/>
+
+  <rect class="box" x="650" y="450" width="200" height="95"/>
+  <text class="label" x="750" y="491">上轮酒醅出池</text><text class="sub" x="750" y="522">发酵成熟后取出</text>
+  <path class="flow" d="M750 450V330"/>
+
+  <rect class="box" x="950" y="450" width="200" height="95"/>
+  <text class="label" x="1050" y="491">出甑与摊凉</text><text class="sub" x="1050" y="522">酒醅降温</text>
+  <text class="small" x="1080" y="388">酒醅继续加工</text>
+  <path class="flow" d="M1050 330V450"/>
+
+  <rect class="box" x="1250" y="450" width="200" height="95"/>
+  <text class="label" x="1350" y="491">分级贮存</text><text class="sub" x="1350" y="522">原酒进入贮存</text>
+  <path class="flow" d="M1350 330V450"/>
+  <rect class="box" x="1250" y="665" width="200" height="95"/>
+  <text class="label" x="1350" y="706">勾调与灌装</text><text class="sub" x="1350" y="737">一般白酒后续环节</text>
+  <path class="flow" d="M1350 545V665"/>
+
+  <text class="tag" x="70" y="625">酒醅的循环</text>
+  <rect class="box" x="330" y="665" width="200" height="95"/>
+  <text class="label" x="430" y="706">入池发酵</text><text class="sub" x="430" y="737">成熟后进入下一轮</text>
+  <rect class="box" x="650" y="665" width="200" height="95"/>
+  <text class="label" x="750" y="706">加曲</text><text class="sub" x="750" y="737">加入酒曲</text>
+  <rect class="box" x="950" y="665" width="200" height="95"/>
+  <text class="label" x="1050" y="706">酒曲</text><text class="sub" x="1050" y="737">糖化发酵剂</text>
+  <path class="flow" d="M1050 545V600H750V665"/>
+  <path class="flow" d="M950 712H850"/><path class="flow" d="M650 712H530"/>
+  <path class="loop" d="M430 665V580H610V497H650"/>
+  <text class="small" x="438" y="565">下一轮</text>
+
+  <path class="rule" d="M70 810H1530"/>
+  <text class="small" x="70" y="848">局部细节：传统“老五甑”工艺还有丢糟环节；此草图不把任何方框面积当成产量、时长或配比。</text>
+  <text class="small" x="70" y="879">资料范围：公开工艺文献整理。案例名称与完整来源见项目资料清单；线型和视觉规范待后续阶段确定。</text>
+  <text class="small" x="70" y="921">阶段 05 信息组织草图 · 供人工核对叙事方向 · 尚非展板设计稿</text>
+</svg>

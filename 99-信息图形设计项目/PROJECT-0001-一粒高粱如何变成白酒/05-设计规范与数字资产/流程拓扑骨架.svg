@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="800" viewBox="0 0 1700 800" role="img" aria-labelledby="title desc">
+  <title id="title">酿造流程拓扑骨架</title>
+  <desc id="desc">13 个来源节点及 13 条关系构成工艺结构；原酒走向贮存，酒醅加曲发酵并返回下一轮，部分酒醅退出循环。</desc>
+  <defs>
+    <marker id="darkArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1F2827"/></marker>
+    <marker id="warmArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9B3E17"/></marker>
+    <marker id="coolArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1B6864"/></marker>
+    <marker id="grayArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7C807A"/></marker>
+    <style>.bg{fill:#FAF9F4}.card{fill:#fff;stroke:#1F2827;stroke-width:2.5}.warmCard{stroke:#9B3E17}.coolCard{stroke:#1B6864}.grayCard{stroke:#7C807A}.label{font:600 24px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#1F2827;text-anchor:middle}.mini{font:16px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#4E5651;text-anchor:middle}.head{font:600 20px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#1F2827}.note{font:16px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#4E5651}.dark{fill:none;stroke:#1F2827;stroke-width:3;marker-end:url(#darkArrow)}.warm{fill:none;stroke:#9B3E17;stroke-width:3;marker-end:url(#warmArrow)}.cool{fill:none;stroke:#1B6864;stroke-width:3;marker-end:url(#coolArrow)}.feedback{stroke-dasharray:11 8}.gray{fill:none;stroke:#7C807A;stroke-width:2.5;stroke-dasharray:6 7;marker-end:url(#grayArrow)}</style>
+  </defs>
+  <rect class="bg" width="1700" height="800"/>
+  <text class="head" x="60" y="50">结构轨资产：工艺节点与箭头</text>
+  <text class="head" x="1310" y="50">原酒去向</text>
+
+  <g data-node-id="N01"><rect class="card" x="60" y="100" width="190" height="90" rx="5"/><text class="label" x="155" y="139">五粮原料</text><text class="mini" x="155" y="169">高粱等五粮</text></g>
+  <g data-node-id="N03"><rect class="card" x="315" y="100" width="190" height="90" rx="5"/><text class="label" x="410" y="139">甄选与破碎</text><text class="mini" x="410" y="169">处理新原料</text></g>
+  <g data-node-id="N05"><rect class="card" x="625" y="100" width="190" height="90" rx="5"/><text class="label" x="720" y="139">配醅</text><text class="mini" x="720" y="169">新原料＋上轮酒醅</text></g>
+  <g data-node-id="N06"><rect class="card" x="940" y="100" width="190" height="90" rx="5"/><text class="label" x="1035" y="139">上甑混蒸混烧</text><text class="mini" x="1035" y="169">蒸煮与蒸馏</text></g>
+  <g data-node-id="N07"><rect class="card warmCard" x="1310" y="100" width="190" height="90" rx="5"/><text class="label" x="1405" y="139">摘取原酒</text><text class="mini" x="1405" y="169">原酒分支</text></g>
+
+  <g data-node-id="N04"><rect class="card coolCard" x="625" y="345" width="190" height="90" rx="5"/><text class="label" x="720" y="384">上轮酒醅出池</text><text class="mini" x="720" y="414">发酵成熟后取出</text></g>
+  <g data-node-id="N08"><rect class="card coolCard" x="940" y="345" width="190" height="90" rx="5"/><text class="label" x="1035" y="384">出甑与摊凉</text><text class="mini" x="1035" y="414">酒醅降温</text></g>
+  <g data-node-id="N11"><rect class="card warmCard" x="1310" y="345" width="190" height="90" rx="5"/><text class="label" x="1405" y="384">分级贮存</text><text class="mini" x="1405" y="414">原酒进入贮存</text></g>
+
+  <g data-node-id="N10"><rect class="card coolCard" x="315" y="600" width="190" height="90" rx="5"/><text class="label" x="410" y="639">入池发酵</text><text class="mini" x="410" y="669">成熟后进入下一轮</text></g>
+  <g data-node-id="N09"><rect class="card coolCard" x="625" y="600" width="190" height="90" rx="5"/><text class="label" x="720" y="639">加曲</text><text class="mini" x="720" y="669">加入酒曲</text></g>
+  <g data-node-id="N02"><rect class="card" x="940" y="600" width="190" height="90" rx="5"/><text class="label" x="1035" y="639">酒曲</text><text class="mini" x="1035" y="669">糖化发酵剂</text></g>
+  <g data-node-id="N13"><rect class="card grayCard" x="1140" y="600" width="140" height="90" rx="5"/><text class="label" x="1210" y="639">丢糟</text><text class="mini" x="1210" y="669">部分退出</text></g>
+  <g data-node-id="N12"><rect class="card warmCard" x="1310" y="600" width="190" height="90" rx="5"/><text class="label" x="1405" y="639">勾调与灌装</text><text class="mini" x="1405" y="669">一般后续环节</text></g>
+
+  <path data-edge-id="E01" class="dark" d="M250 145H315"/>
+  <path data-edge-id="E02" class="dark" d="M505 145H625"/>
+  <path data-edge-id="E03" class="cool" d="M720 345V190"/>
+  <path data-edge-id="E04" class="dark" d="M815 145H940"/>
+  <path data-edge-id="E05" class="warm" d="M1130 145H1310"/>
+  <path data-edge-id="E06" class="cool" d="M1035 190V345"/>
+  <path data-edge-id="E07" class="cool" d="M1035 435V520H720V600"/>
+  <path data-edge-id="E08" class="dark" d="M940 645H815"/>
+  <path data-edge-id="E09" class="cool" d="M625 645H505"/>
+  <path data-edge-id="E10" class="cool feedback" d="M410 600V485H590V390H625"/>
+  <path data-edge-id="E11" class="gray" d="M1130 190L1210 250V600"/>
+  <path data-edge-id="E12" class="warm" d="M1405 190V345"/>
+  <path data-edge-id="E13" class="warm" d="M1405 435V600"/>
+  <text class="note" x="60" y="745">实线箭头表示工艺去向；冷色虚线表示下一轮；灰色支路表示部分酒醅退出。所有节点大小均不表示产量、配比或耗时。</text>
+  <text class="note" x="60" y="776">这是可编辑的流程结构资产，不是已经装配完成的展板。</text>
+</svg>
